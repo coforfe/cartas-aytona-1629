@@ -1,0 +1,16 @@
+{
+ "caso": "a",
+ "signos": 474,
+ "distintos": 121,
+ "filas": 14,
+ "signos_en_filas": 41,
+ "parte_carta": 0.37,
+ "parte_control": 0.28,
+ "se_ve": 0.08,
+ "falsas": 0.0,
+ "ventaja_mediana": 0.068,
+ "ventaja_min": 0.021,
+ "barajando_max": 0.061,
+ "acierto_filas": 0.45,
+ "acierto_resto": 0.1
+}
