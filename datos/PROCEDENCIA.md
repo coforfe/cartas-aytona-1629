@@ -26,3 +26,16 @@ Extraídas sin cambios en `derivados/imgN.jpeg`.
 
 **Comprobado:** cada página del PDF trae una fotografía y un rótulo pequeño de la BNE; no hay repetidas; la imagen descargada de las dos maneras es idéntica byte a byte.
 **Inferido:** los folios de la izquierda, por la foliación de los rectos.
+
+## Clave K6A de Cyphersolver (descargada el 2026-12-27, con permiso de la persona usuaria)
+
+Repositorio https://github.com/dbourdeau/cyphersolver, carpeta `targets/santacruz1630`, commit 55ad7a9c7ca729a8692b984f15b185a85b8b790c. Licencia MIT.
+Clave de Brice Dudout («cifra A» de Felipe IV, 1627-1632). Guardada en `datos/raw/cyphersolver_santacruz1630/`, de solo lectura, sin cambios.
+
+| Archivo | Bytes | SHA-256 |
+|:---|:---:|:---|
+| `key_K6A.tsv` | 3611 | 86a740ed9a245fc82952c59dab996eddcd060933f2ccd33a74bc5f01db204415 |
+| `key_K6A_additions.tsv` | 970 | 08b43f060b597de72c7e44d9b92c7c795ca09b8111e7f40d74acb7a0e1d66547 |
+| `key_K6A_additions_EM.tsv` | 2289 | e2a505fcac29e51c6663ac9a2854b0a3fcccd2e19913440f15e5f6643107d8dd |
+
+`datos/referencia/pg2000_es_quijote.txt`: Proyecto Gutenberg, libro 2000, dominio público; SHA-256 8a3738c6… (copiado de CartaVenecia1523).

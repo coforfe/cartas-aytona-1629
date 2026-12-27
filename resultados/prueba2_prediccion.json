@@ -1,0 +1,84 @@
+{
+ "prueba": 2,
+ "fecha": "2026-12-27",
+ "semilla": 20330102,
+ "pregunta": "¿La clave K6A de la cifra A de Felipe IV (Cyphersolver, sin cambios) lee las cartas a Aytona de 26-7-1629?",
+ "M1_minimo": 0.6,
+ "M1_refuta": 0.4,
+ "regla": "En cada carta: superada si M1 >= 0.60 y M2 > máximo de 200 claves barajadas; refutada si M1 < 0.40 o M2 <= mediana de las barajadas; entre medias, no concluyente. La carta 1 se mide primero; la carta 2 (reserva, f. 384r) se transcribe después y se mide con la misma clave, sin cambiar nada.",
+ "refutaria": "Que la carta 1 no supere a las barajadas, o que la supere y la carta 2 no.",
+ "limites_esperados": "Antes de sellar se conocían, por la página web de Cyphersolver, unos diez valores (128 Emperador, 222 Italia, ven el, fan que, 97 pa, 65 la, 9 n, 40 i...) y que «ven 128» aparece en la carta 1. Los signos raros no se miden. La carta 1 tiene 474 grupos; en la calibración un control positivo superó a las barajadas por poco.",
+ "calibracion": {
+  "semilla": 20330102,
+  "grupos_carta1": 474,
+  "valores_en_clave": 257,
+  "positivo": [
+   {
+    "cobertura": 1.0,
+    "nota": -2.127,
+    "barajadas_max": -2.668,
+    "barajadas_mediana": -2.881
+   },
+   {
+    "cobertura": 1.0,
+    "nota": -2.047,
+    "barajadas_max": -2.527,
+    "barajadas_mediana": -2.787
+   },
+   {
+    "cobertura": 1.0,
+    "nota": -2.081,
+    "barajadas_max": -2.618,
+    "barajadas_mediana": -2.845
+   },
+   {
+    "cobertura": 1.0,
+    "nota": -1.99,
+    "barajadas_max": -2.465,
+    "barajadas_mediana": -2.735
+   },
+   {
+    "cobertura": 1.0,
+    "nota": -2.784,
+    "barajadas_max": -2.866,
+    "barajadas_mediana": -3.124
+   }
+  ],
+  "negativo": [
+   {
+    "nota": -2.598,
+    "barajadas_max": -2.486,
+    "barajadas_mediana": -2.563
+   },
+   {
+    "nota": -2.554,
+    "barajadas_max": -2.48,
+    "barajadas_mediana": -2.56
+   },
+   {
+    "nota": -2.572,
+    "barajadas_max": -2.48,
+    "barajadas_mediana": -2.582
+   },
+   {
+    "nota": -2.628,
+    "barajadas_max": -2.445,
+    "barajadas_mediana": -2.562
+   },
+   {
+    "nota": -2.616,
+    "barajadas_max": -2.481,
+    "barajadas_mediana": -2.558
+   }
+  ]
+ },
+ "sha256": {
+  "analisis/prueba_k6a.py": "5fedb311837e91da1004d7e8016dcd17afe65a7f07a28d808f102d52d6c6b67b",
+  "datos/raw/cyphersolver_santacruz1630/key_K6A.tsv": "86a740ed9a245fc82952c59dab996eddcd060933f2ccd33a74bc5f01db204415",
+  "datos/raw/cyphersolver_santacruz1630/key_K6A_additions.tsv": "08b43f060b597de72c7e44d9b92c7c795ca09b8111e7f40d74acb7a0e1d66547",
+  "datos/raw/cyphersolver_santacruz1630/key_K6A_additions_EM.tsv": "e2a505fcac29e51c6663ac9a2854b0a3fcccd2e19913440f15e5f6643107d8dd",
+  "datos/referencia/pg2000_es_quijote.txt": "8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321",
+  "resultados/transcripcion_v1_carta1.txt": "1b0f8522f6de0137d7c2fd8079737181ae8e6c3960b39bb5d09f97f956fa63a6",
+  "datos/raw/bne_mss2361_imgs389-396.pdf": "aaa1f4d43145838fc1ad87eb27dd0c8455680da2a93bcf4f40e3d344bfad2738"
+ }
+}
