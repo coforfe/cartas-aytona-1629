@@ -27,7 +27,7 @@ La salida literal de la clave, renglón a renglón, está en `resultados/lectura
 
 > pues **a la diversión de Francia, me ha parecido deciros que** [es] **imposible que se obre en Italia con efecto** ‹…› si el **Emperador no rompe con ejército** ‹…› **con Francia**, que ‹…› lo todo ‹…› **obraremos** ‹…› públicos ‹…›
 >
-> **Lo que toca a la proposición que** ‹…› Bruneau ‹…› que el ‹…› ocupe toda la ‹…› **del Palatinado inferior**, ‹…› **será bien que insistáis siempre** en la ‹…› **sin daros por despedido, por lo que importa que del Palatinado se saque alguna utilidad para** los ‹…› estados, y con menos ‹…›
+> **Lo que toca a la proposición que** ‹…› Bruneau ‹…› que el ‹…› ocupe **toda la gente** ‹…› **del Palatinado inferior**, ‹…› **será bien que insistáis siempre** en la ‹…› **sin daros por despedido, por lo que importa que del Palatinado se saque alguna utilidad para** los ‹…› estados, y con menos ‹…›
 >
 > **Lo que propone Bruneau** ‹…› **podría** ‹…› **contentar, pues si se sacase una liga defensiva y ofensiva del Imperio** [y] **Alemania perpetua** ‹…› **y contra** el ‹…›deses (¿holandeses?) ‹…› **se sacaría** ‹…› **utilidad del Palatinado, aunque no se especificase** ‹…›
 >
@@ -43,6 +43,12 @@ La salida literal de la clave, renglón a renglón, está en `resultados/lectura
 - Después vuelve a la cuestión del Palatinado. Hay que insistir en que se saque de él alguna ventaja, y lo mejor sería una liga perpetua, defensiva y ofensiva, con el Imperio. Si se consigue, entregar el Palatinado no sería perder.
 - «Bruneau» (inferido por la lectura «b ru ne a u», dos veces) podría ser un agente que trataba el asunto. No hemos comprobado quién era.
 - Se leen con seguridad razonable unos dos tercios de la cifra. Lo demás va a trozos.
+
+**Revisión del 27 de diciembre de 2026** (a petición de Cyphersolver, issue 4441; `resultados/transcripcion_v2_carta1.txt`, `analisis/edicion_k6a_v2.py`). Se volvieron a mirar en las fotos los grupos sin valor:
+- «51» es el signo «SL» de la clave (= c), «180» es «188» (= gente) y el último grupo de v06 es «73» (= ri). Ahora se lee **«ocupe toda la gente»** y **«del Palatinado inferior será bien»**.
+- El signo que llamábamos `G` son al menos dos: en v07 es una ʒ (3 con cola), que vale **r** («inferior»); en r4 y v02 es una g con lazo, sin valor seguro.
+- Siguen sin valor, tal como están copiados: 201, 130, glo, M, 7, bur, bor, fic. El `7` podría ser *t* («en[t]regar», v04), pero sale dos veces y no basta (inferido, sin usar).
+- Grupos sin valor en la carta 1: de 28 a 23.
 
 ## Carta 2 · gracias al Emperador por el socorro de Bolduque
 

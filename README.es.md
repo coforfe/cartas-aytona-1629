@@ -159,6 +159,16 @@ La clave K6A, sin cambios, reproduce ese descifrado. La cifra dice además una f
 
 ## Cambios recientes y conclusiones
 
+### Revisión de la carta 1 que pidió Cyphersolver · 27 de diciembre de 2026
+
+![Arriba, la cifra de la carta 2; debajo, tras una raya roja, el principio del descifrado de la época](docs/img/carta2_cifra_y_claro.jpg)
+
+*Carta 2, f. 384r: la cifra y su descifrado de la época. Foto: Biblioteca Nacional de España, Mss/2361, CC BY 4.0; recortada y montada.*
+
+- **Cinco grupos de la carta 1 estaban mal copiados.** Mirados otra vez en la foto, «51» es el signo «SL» (= c), «180» es «188» (= gente) y otro grupo es «73» (= ri). Se lee ahora «ocupe toda la gente» y «del Palatinado inferior será bien».
+- **El signo `G` son al menos dos**, como sospechaba Cyphersolver: uno de ellos vale *r*.
+- Grupos sin valor en la carta 1: de 28 a 23. Detalle en la [lectura](lectura_carta_aytona_1629.md).
+
 ### La clave K6A lee las dos cartas de 1629 · 27 de diciembre de 2026
 
 ![Arriba, la cifra de la carta 2; debajo, tras una raya roja, el principio del descifrado de la época](docs/img/carta2_cifra_y_claro.jpg)
@@ -194,6 +204,7 @@ python3 -I analisis/prueba_k6a.py . comprobar 1
 python3 -I analisis/prueba_k6a.py . comprobar 2
 python3 -I analisis/comparar_descifrado_carta2.py .
 python3 -I analisis/edicion_k6a.py .
+python3 -I analisis/edicion_k6a_v2.py .
 ```
 
 ## Licencia y créditos

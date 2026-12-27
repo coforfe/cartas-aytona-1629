@@ -157,6 +157,16 @@ The K6A key, unchanged, reproduces that decipherment. The cipher also has one mo
 
 ## Recent changes and conclusions
 
+### The review of letter 1 asked for by Cyphersolver · 27 December 2026
+
+![Above, the cipher of letter 2; below, after a red line, the start of the period decipherment](docs/img/carta2_cifra_y_claro.jpg)
+
+*Letter 2, f. 384r: the cipher and its period decipherment. Image: Biblioteca Nacional de España, Mss/2361, CC BY 4.0; cropped and combined.*
+
+- **Five groups of letter 1 had been miscopied.** Looked at again on the image, "51" is the sign "SL" (= c), "180" is "188" (= gente) and another group is "73" (= ri). It now reads "ocupe toda la gente" and "del Palatinado inferior será bien".
+- **The sign `G` is at least two signs**, as Cyphersolver suspected: one of them is *r*.
+- Groups without a value in letter 1: from 28 to 23. Details in the [reading](lectura_carta_aytona_1629.en.md).
+
 ### The K6A key reads both letters of 1629 · 27 December 2026
 
 ![Top, the cipher of letter 2; below a red line, the beginning of the period decipherment](docs/img/carta2_cifra_y_claro.jpg)
@@ -192,6 +202,7 @@ python3 -I analisis/prueba_k6a.py . comprobar 1
 python3 -I analisis/prueba_k6a.py . comprobar 2
 python3 -I analisis/comparar_descifrado_carta2.py .
 python3 -I analisis/edicion_k6a.py .
+python3 -I analisis/edicion_k6a_v2.py .
 ```
 
 ## Licence and credits

@@ -41,6 +41,12 @@
 - "Bruneau" (read twice as "b ru ne a u") may be an agent in the negotiation. We have not checked who he was.
 - About two thirds of the cipher reads with reasonable confidence; the rest is fragmentary.
 
+**Review of 27 December 2026** (asked by Cyphersolver, issue 4441; `resultados/transcripcion_v2_carta1.txt`, `analisis/edicion_k6a_v2.py`). The groups without a value were looked at again on the images:
+- "51" is the key's sign "SL" (= c), "180" is "188" (= gente) and the last group of v06 is "73" (= ri). It now reads **"ocupe toda la gente"** and **"del Palatinado inferior será bien"**.
+- The sign we called `G` is at least two signs: in v07 it is a ʒ (3 with a tail), worth **r** ("inferior"); in r4 and v02 it is a g with a loop, with no sure value.
+- Still without a value, as copied: 201, 130, glo, M, 7, bur, bor, fic. `7` might be *t* ("en[t]regar", v04), but it occurs twice and that is not enough (inferred, not used).
+- Groups without a value in letter 1: from 28 to 23.
+
 ## Letter 2 · thanks to the Emperor for the relief of Bois-le-Duc
 
 **Heading.** *Copy of a letter of His Majesty to the Marquis of Aytona, ambassador extraordinary in Flanders, with a letter of thanks to the Emperor for the relief of Bois-le-Duc.*
