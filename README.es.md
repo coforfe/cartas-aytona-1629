@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).**
+**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1629).
 
 > **Estado:**
 > - **La clave K6A de la «cifra A» de Felipe IV, reconstruida en [Cyphersolver](https://github.com/dbourdeau/cyphersolver), lee las dos cartas sin cambios.**
@@ -10,7 +10,7 @@
 > - **Carta 2:** se lee entera, y coincide con el descifrado de la época que la acompaña.
 > - **Falta** que lo revise una persona experta.
 
-**Ir a:** [Qué dicen](#qué-dicen-las-cartas-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-las-cartas-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
@@ -40,6 +40,34 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **Cuánto falla la transcripción.** La hizo un solo lector, un modelo de Claude.
 
 <!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** Era la guerra de los Treinta Años. En 1629 los holandeses sitiaban Bolduque ('s-Hertogenbosch), y el Emperador, aliado de Felipe IV, mandó tropas para socorrerla. En Italia, España luchaba con Francia por la sucesión de Mantua. El Palatinado, conquistado en los años veinte, seguía en manos españolas e imperiales.
+
+**Qué preocupaba.** Cómo obligar al Emperador a comprometerse. El rey quería que rompiera con Francia y, a cambio de devolver el Palatinado, una liga perpetua, ofensiva y defensiva, del Imperio con España. Bolduque se rindió en septiembre de 1629.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg"><img src="docs/img/retratos/1632_fernando_ii.jpg" width="110" alt="Retrato de Fernando II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Fernando_II_del_Sacro_Imperio_Romano_Germ%C3%A1nico">Fernando II</a></b><br>el Emperador, «mi tío»</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Felipe IV](https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a)**, rey de España.
+- *Recibe:* el **[marqués de Aytona](https://es.wikipedia.org/wiki/Francisco_de_Moncada_y_Moncada)**, Francisco de Moncada, embajador extraordinario en Flandes.
+- *Se menciona a:* el **[emperador Fernando II](https://es.wikipedia.org/wiki/Fernando_II_del_Sacro_Imperio_Romano_Germ%C3%A1nico)**, «mi tío»; su hijo el **[rey de Hungría](https://es.wikipedia.org/wiki/Fernando_III_del_Sacro_Imperio_Romano_Germ%C3%A1nico)**, el futuro Fernando III; la infanta **[Isabel Clara Eugenia](https://es.wikipedia.org/wiki/Isabel_Clara_Eugenia_de_Austria)**, gobernadora de Flandes, «mi tía»; **[Wallenstein](https://es.wikipedia.org/wiki/Albrecht_von_Wallenstein)**, «el duque de Fritland»; y un «Bruneau» que hace una propuesta sobre el Palatinado (lectura inferida).
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Fernando II:** anónimo, 1614. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg)
+
+</details>
+
 <!-- /contexto -->
 
 ## Qué dicen las cartas, en español y en inglés
@@ -161,3 +189,4 @@ python3 -I analisis/edicion_k6a.py .
 - **Fotos:** Biblioteca Nacional de España, Mss/2361, CC BY 4.0.
 - **Clave:** Brice Dudout, Cyphersolver, `targets/santacruz1630`, MIT.
 - **Este trabajo:** el código va con licencia MIT ([LICENSE](LICENSE)); textos, figuras y resultados, con CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).

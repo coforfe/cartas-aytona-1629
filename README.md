@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas).**
+**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It lists all the letters in historical order, with [the context and people of this one](https://github.com/coforfe/cartas-cifradas#carta-1629).
 
 > **Status:**
 > - **The K6A key of Philip IV's "cipher A", reconstructed on [Cyphersolver](https://github.com/dbourdeau/cyphersolver), reads both letters unchanged.**
@@ -10,7 +10,7 @@
 > - **Letter 2:** reads in full and matches the period decipherment that comes with it.
 > - **Still needed:** review by an expert.
 
-**Go to:** [What they say](#what-the-letters-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Limits](#limits) · [How to reproduce](#how-to-reproduce)
+**Go to:** [Context and people](#historical-context-and-people) · [What they say](#what-the-letters-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Limits](#limits) · [How to reproduce](#how-to-reproduce)
 
 ## Executive summary
 
@@ -40,6 +40,34 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 - **How many transcription errors there are.** A single reader, a Claude model, made it.
 
 <!-- contexto -->
+## Historical context and people
+
+**Why it was written.** It was the Thirty Years' War. In 1629 the Dutch besieged Bois-le-Duc ('s-Hertogenbosch), and the Emperor, Philip IV's ally, sent troops to relieve it. In Italy, Spain was fighting France over the succession of Mantua. The Palatinate, conquered in the 1620s, was still held by Spanish and imperial troops.
+
+**What was worrying them.** How to make the Emperor commit himself. The king wanted him to break with France and, in return for giving back the Palatinate, a perpetual offensive and defensive league of the Empire with Spain. Bois-le-Duc surrendered in September 1629.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg"><img src="docs/img/retratos/1632_fernando_ii.jpg" width="110" alt="Portrait of Ferdinand II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Ferdinand_II,_Holy_Roman_Emperor">Ferdinand II</a></b><br>the Emperor, “my uncle”</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Philip IV](https://en.wikipedia.org/wiki/Philip_IV_of_Spain)**, King of Spain.
+- *Recipient:* the **[Marquis of Aytona](https://en.wikipedia.org/wiki/Francisco_de_Moncada,_3rd_Marquis_of_Aitona)**, Francisco de Moncada, ambassador extraordinary in Flanders.
+- *Mentioned:* the **[Emperor Ferdinand II](https://en.wikipedia.org/wiki/Ferdinand_II,_Holy_Roman_Emperor)**, “my uncle”; his son the **[King of Hungary](https://en.wikipedia.org/wiki/Ferdinand_III,_Holy_Roman_Emperor)**, the future Ferdinand III; the Infanta **[Isabella Clara Eugenia](https://en.wikipedia.org/wiki/Isabella_Clara_Eugenia)**, governor of Flanders, “my aunt”; **[Wallenstein](https://en.wikipedia.org/wiki/Albrecht_von_Wallenstein)**, “the Duke of Fritland”; and a “Bruneau” who makes a proposal about the Palatinate (inferred reading).
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Ferdinand II:** anonymous, 1614. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg)
+
+</details>
+
 <!-- /contexto -->
 
 ## What the letters say, in Spanish and English
@@ -159,3 +187,4 @@ python3 -I analisis/edicion_k6a.py .
 - **Photos:** Biblioteca Nacional de España, Mss/2361, CC BY 4.0.
 - **Key:** Brice Dudout, Cyphersolver, `targets/santacruz1630`, MIT.
 - **This work:** code under the MIT licence ([LICENSE](LICENSE)); texts, figures and results under CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).
