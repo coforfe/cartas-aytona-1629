@@ -1,0 +1,37 @@
+# Salida literal de la clave K6A (Cyphersolver, targets/santacruz1630, sin cambios). Renglón | cifra | salida. [x] sin valor; <x> signo no medido.
+r1	9 del van 11 fir er F id 16 9 bra 154 xer Δ	n pues al a di ue <F> si o n [bra] francia me <Δ>
+r2	4 sal 2 pin for bra pin 14 v fan 9 40 Z	a par e ci do [bra] ci i s que n i <Z>
+r3	Ja id n 66 77 fan ed 18 n 72 Q 222	<Ja> si b le es que se o b re <Q> italia
+r4	pon 9 136 11 77 ha G pon ti far for id ven 128	co n efecto a es ta <G> co [ti] da do si el emperador
+r5	ter F 16 Z 98 pon 9 148 Δ 75 17 18 pon 9	ne <F> o <Z> pe co n exercito <Δ> ru o o co n
+r6	154 fan 201 63 ho fer v 18 n 71 72 xer	francia que [201] lo to de s o b ra re me
+r7	v xol xer fir 19 je n 67 pon v 40 bur v en 9	s fo me di [19] [je] b li co s i [bur] s ie n
+v01	68 fan ho gan van 11 T Ja id pin 18 9 fan	lo que to [gan] al a <T> <Ja> si ci o n que
+v02	Δ 12 51 16 55 4 fan v n 75 ter 4 20 G pen	<Δ> i [51] o x a que s b ru ne a u <G> ce
+v03	5 gan fer fan ven 130 ti bra glo 18 pun 98	n [gan] de que el [130] [ti] [bra] [glo] o cu pe
+v04	ho far 65 180 18 M 12 fer 9 ha K 11 Q 7 72	to da la [180] o <M> i de n ta <K> a <Q> [7] re
+v05	92 ti xer 65 on Z 71 v T 65 51 76 Q 7 15	ga [ti] me la io <Z> ra s <T> la [51] as <Q> [7] [15]
+v06	Z fan bre K 97 65 hi tar ho 40 9 9 xel 75?	<Z> que [bre] <K> pa la ti na to i n n fe ru
+v07	18 G id 71 lon fan 40 9 id v ha 18 bar	o <G> si ra bien que i n si s ta o siempre
+v08	Q 65 N id 9 far 74 v sol o 77 98 fic for	<Q> la <N> si n da ro s por [o] es pe [fic] do
+v09	sol 68 fan 36 Z sol ha fan o ven 97 65	por lo que i <Z> por ta que [o] el pa la
+v10	5? tar 50 ed ad fan fal 20 hi 67 far o sal	n na cin se sa que alguna u ti li da [o] par
+v11	11 68 v T 74 9 9 79 146 40 pon 9 xer bor v	a lo s <T> ro n n os estado i co n me [bor] s
+v12	68 fan T 74 Ja ter n 75 ter t 4 20 tar v	lo que <T> ro <Ja> ne b ru ne [t] a u na s
+v13	Ja o 73 4 xer 8 pon 9 he 9 ha F del id ed	<Ja> [o] ri a me [8] co n te n ta <F> pues si se
+v14	ad gan ed 20 tar 227 fer xel 9 id ar 18	sa [gan] se u na liga de fe n si ua o
+v15	xel 9 id ar o ven 206 fel 98 hu 4 sal 12	fe n si ua [o] el imperia alemania pe tu a par i
+v16	152 40 pon 9 y 71 ven 12 9 fer ed v pon 9	[152] i co n t ra el i n de se s co n
+v17	ad ir far bra ed G n 73 4 ed gan fer xir	sa ui da [bra] se <G> b ri a se [gan] de mi
+v18	20 hi 67 far o ven 97 65 hi tar ho 4 20 9	u ti li da [o] el pa la ti na to a u n
+v19	fan ter ed 77 98 pin xel pan ed 9 T 65 ti	que ne se es pe ci fe ca se n <T> la [ti]
+v20	40 54 Q 136 68 fan ed bre er for ed 4 ti	i [54] <Q> efecto lo que se [bre] ue do se a [ti]
+v21	77 Q R? ti 65 20 fir 16 9 pon 9 ven 206	es <Q> <R> [ti] la u di o n co n el imperia
+v22	40 fex xel 9 id ar on xel 9 id ar Q 152	i [fex] fe n si ua io fe n si ua <Q> [152]
+v23	40 for xel 9 id ar Q ho far v sal he Δ	i do fe n si ua <Q> to da s par te <Δ>
+v24	40 tel id an 11 G an pon 9 ed 96 12 for	i quando si ia a <G> ia co n se gu i do
+v25	Q y 72 92 9 for ven 97 65 hi tar ho ed	<Q> t re ga n do el pa la ti na to se
+v26	fan far 72 92 tar 9 for Δ 97 65 hi tar ho	que da re ga na n do <Δ> pa la ti na to
+v27	v 40 65 pon ad bra xar on ti 205 fan je	s i la co sa [bra] ma io [ti] importancia que [je]
+v28	2 fer 16 X 72 pen ti ed 55 4 xar v 4	e de o <X> re ce [ti] se x a ma s a
+v29	xir xar ten 28 4	mi ma ner rice a
