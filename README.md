@@ -50,7 +50,14 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 
 <table align="center">
 <tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Portrait of Philip IV"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_IV_of_Spain">Philip IV</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Francisco_de_Moncada,_Marqu%C3%A9s_de_Aytona,_by_Anthonis_van_Dyck.jpg"><img src="docs/img/retratos/1629_marques_de_aytona.jpg" width="110" alt="Portrait of The Marquis of Aytona"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francisco_de_Moncada,_3rd_Marquis_of_Aitona">The Marquis of Aytona</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Isabella_Rubens.jpg"><img src="docs/img/retratos/1629_isabel_clara_eugenia.jpg" width="110" alt="Portrait of Isabella Clara Eugenia"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Isabella_Clara_Eugenia">Isabella Clara Eugenia</a></b><br>governor of Flanders, “my aunt”</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg"><img src="docs/img/retratos/1632_fernando_ii.jpg" width="110" alt="Portrait of Ferdinand II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Ferdinand_II,_Holy_Roman_Emperor">Ferdinand II</a></b><br>the Emperor, “my uncle”</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Frans_Luycx_002_-_Emperor_Ferdinand_III.jpg"><img src="docs/img/retratos/1629_fernando_iii.jpg" width="110" alt="Portrait of The King of Hungary"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Ferdinand_III,_Holy_Roman_Emperor">The King of Hungary</a></b><br>the future Ferdinand III</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Albrecht_von_Wallenstein.jpeg"><img src="docs/img/retratos/1629_wallenstein.jpg" width="110" alt="Portrait of Wallenstein"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Albrecht_von_Wallenstein">Wallenstein</a></b><br>“the Duke of Fritland”</sub></td>
 </tr>
 </table>
 
@@ -64,7 +71,12 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 
 The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
 
+- **Philip IV:** Diego Velázquez, 1644; Frick Collection. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_%28Vel%C3%A1zquez%29.jpg)
+- **The Marquis of Aytona:** Anthony van Dyck, about 1633-1634; Kunsthistorisches Museum, Vienna. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Francisco_de_Moncada,_Marqu%C3%A9s_de_Aytona,_by_Anthonis_van_Dyck.jpg)
+- **Isabella Clara Eugenia:** workshop of Rubens, about 1615; National Gallery, London. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Isabella_Rubens.jpg)
 - **Ferdinand II:** anonymous, 1614. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kaiser_Ferdinand_II._1614.jpg)
+- **The King of Hungary:** Frans Luycx, about 1637-1638; Kunsthistorisches Museum, Vienna. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Frans_Luycx_002_-_Emperor_Ferdinand_III.jpg)
+- **Wallenstein:** copy by Julius Schnorr von Carolsfeld, 1823, of an original by Van Dyck of 1629. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Albrecht_von_Wallenstein.jpeg)
 
 </details>
 
