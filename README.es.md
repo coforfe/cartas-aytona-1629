@@ -42,7 +42,7 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 <!-- contexto -->
 ## Contexto histórico y personajes
 
-**Por qué se escribió.** Era la guerra de los Treinta Años. En 1629 los holandeses sitiaban Bolduque ('s-Hertogenbosch), y el Emperador, aliado de Felipe IV, mandó tropas para socorrerla. En Italia, España luchaba con Francia por la sucesión de Mantua. El Palatinado, conquistado en los años veinte, seguía en manos españolas e imperiales.
+**Por qué se escribió.** Era la guerra de los Treinta Años. En 1629 los holandeses sitiaban Bolduque ('s-Hertogenbosch), y el Emperador, aliado de Felipe IV, mandó tropas para socorrerla. En Italia, España luchaba con Francia por la sucesión de Mantua. El Palatinado, conquistado unos años antes, seguía en manos españolas e imperiales.
 
 **Qué preocupaba.** Cómo obligar al Emperador a comprometerse. El rey quería que rompiera con Francia y, a cambio de devolver el Palatinado, una liga perpetua, ofensiva y defensiva, del Imperio con España. Bolduque se rindió en septiembre de 1629.
 

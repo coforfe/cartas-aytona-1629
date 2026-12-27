@@ -42,7 +42,7 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 <!-- contexto -->
 ## Historical context and people
 
-**Why it was written.** It was the Thirty Years' War. In 1629 the Dutch besieged Bois-le-Duc ('s-Hertogenbosch), and the Emperor, Philip IV's ally, sent troops to relieve it. In Italy, Spain was fighting France over the succession of Mantua. The Palatinate, conquered in the 1620s, was still held by Spanish and imperial troops.
+**Why it was written.** It was the Thirty Years' War. In 1629 the Dutch besieged Bois-le-Duc ('s-Hertogenbosch), and the Emperor, Philip IV's ally, sent troops to relieve it. In Italy, Spain was fighting France over the succession of Mantua. The Palatinate, conquered a few years earlier, was still held by Spanish and imperial troops.
 
 **What was worrying them.** How to make the Emperor commit himself. The king wanted him to break with France and, in return for giving back the Palatinate, a perpetual offensive and defensive league of the Empire with Spain. Bois-le-Duc surrendered in September 1629.
 
