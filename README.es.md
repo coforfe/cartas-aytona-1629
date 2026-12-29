@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1629).
+**Parte de la serie [Cartas en clave, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1629).
 
 > **Estado:**
 > - **La clave K6A de la «cifra A» de Felipe IV, reconstruida en [Cyphersolver](https://github.com/dbourdeau/cyphersolver), lee las dos cartas sin cambios.**
