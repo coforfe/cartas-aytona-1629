@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It lists all the letters in historical order, with [the context and people of this one](https://github.com/coforfe/cartas-cifradas#carta-1629).
+**Part of the series [Letters in cipher, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It lists all the letters in historical order, with [the context and people of this one](https://github.com/coforfe/cartas-cifradas#carta-1629).
 
 > **Status:**
 > - **The K6A key of Philip IV's "cipher A", reconstructed on [Cyphersolver](https://github.com/dbourdeau/cyphersolver), reads both letters unchanged.**
